@@ -1,0 +1,19 @@
+Suggested repository name:
+Project-Fulcrum
+
+Suggested initial commit:
+chore(baseline): establish FUL-BL-A mechanical design baseline
+
+Suggested tag:
+ful-bl-a
+
+Suggested first commands after creating the empty GitHub repository:
+
+git init
+git branch -M main
+git add .
+git commit -m "chore(baseline): establish FUL-BL-A mechanical design baseline"
+git remote add origin <YOUR_GITHUB_REPO_URL>
+git push -u origin main
+git tag -a ful-bl-a -m "Project Fulcrum Baseline A"
+git push origin ful-bl-a
